@@ -27,8 +27,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: (https://www.frontendmentor.io/solutions/qr-code-component-with-semantic-html-and-flexbox-s5WfuiqJop)
+- Live Site URL: (https://pj-qrcode-component.netlify.app/)
 
 ## My process
 
@@ -87,6 +87,4 @@ I used Muse as a learning assistant during this project: to prepare the challeng
 
 ## Acknowledgments
 
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+Thanks to the Scrimba Frontend Developer Career Path for the foundations, and to the Frontend Mentor community for the challenge and feedback. 
