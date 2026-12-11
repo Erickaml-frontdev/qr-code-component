@@ -15,7 +15,7 @@ body{
 
 .card{
     width: 100%;
-    max-width: 256px;
+    max-width: 320px;
     background: hsl(0, 0%, 100%);
     padding: 16px 16px 40px;
     border-radius: 20px;
@@ -29,7 +29,7 @@ body{
 }
 
 .card-body{
-    width: 256px;
+    max-width: 256px;
     margin: 0 auto;
 }
 h1{
